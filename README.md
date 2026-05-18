@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello 👋
 
 <!--
 **gwynforthewyn/gwynforthewyn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Most of the work I do in this account is building tooling for my LLC, PlayTechnique. The highlights today include Andrew, an Indie Web supporting web server that encourages you to write html, css and javascript.
+
+I give talks and they're pretty good; you can see more about this on [https://playtechnique.io/public-speaking/](https://playtechnique.io/public-speaking).
+
+I love learning about unix and open source community history and telling people about it. I love diving deep on linux development and systems administration topics and teaching and mentoring people about these.
+
+Contacting me is best done via [emailing me](mailto:gwyn@playtechnique.io), though I do also hang out in [Denver DevOps Meetup Slack](https://rb.gy/b8zfq).
